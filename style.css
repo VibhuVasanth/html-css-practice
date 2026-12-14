@@ -1,0 +1,60 @@
+
+:root {
+    --bg: #56dd81;
+    --text: #EFF9F0;
+    --mauve: #6B4D57;
+    --almond: #DDC8C4;
+}
+
+
+
+body {
+
+    background-color: rgb(234, 22, 22);
+    background-color: var(--bg);
+    /*color: white;*/
+    color: var(--text);
+    font-family:'Times New Roman', Times, serif;
+    font-size: medium;
+    margin: 20px;
+    text-align: center;
+
+
+}
+
+h1 {
+    background-color:aquamarine;
+    color:brown;
+
+}
+
+p,ul,ol,table {
+
+    max-width:600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+
+table {
+
+    background-color: rgb(244, 166, 64);
+    color: darkgreen;
+    width:60%;
+}
+
+th,td{
+    background-color: rgb(234, 92, 92);
+    border:1px dotted white;
+}
+
+a {
+    color: yellow;
+}
+
+a:hover {
+    color:green;
+}
+
+img {
+    width: 400px;
+}
